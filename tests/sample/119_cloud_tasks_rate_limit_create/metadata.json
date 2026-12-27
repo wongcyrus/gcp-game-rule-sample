@@ -1,0 +1,49 @@
+{
+  "title": "Cloud Tasks Queue Rate Limiting",
+  "category": "Compute & Serverless",
+  "task_type": "create",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 12,
+  "check_seconds_estimate": 2,
+  "check_fail_seconds_estimate": 78,
+  "cleanup_seconds_estimate": 11,
+  "services": [
+    "cloudtasks",
+    "project"
+  ],
+  "skills": [
+    "Creating Cloud Tasks queues using the Cloud Console or CLI",
+    "Configuring max_dispatches_per_second and max_concurrent_dispatches",
+    "Setting retry limits including max_attempts and backoff durations",
+    "Validating queue configuration using the Cloud Tasks Python SDK"
+  ],
+  "verified_at": "2026-12-26T15:14:53Z",
+  "schema_version": 1,
+  "task_id": "119_cloud_tasks_rate_limit_create",
+  "tags": [
+    "beginner",
+    "cloudtasks",
+    "create",
+    "project"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "3c557cc1df4c64c0",
+    "content_sha256": "3c557cc1df4c64c0",
+    "updated_at": "2026-12-26T15:14:53Z"
+  }
+}

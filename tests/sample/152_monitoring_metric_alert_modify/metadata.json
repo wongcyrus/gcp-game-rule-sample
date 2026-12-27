@@ -1,0 +1,49 @@
+{
+  "title": "Cloud Monitoring Metric Threshold Alerting",
+  "category": "Observability & Operations",
+  "task_type": "modify",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 16,
+  "check_seconds_estimate": 1,
+  "check_fail_seconds_estimate": 73,
+  "cleanup_seconds_estimate": 16,
+  "services": [
+    "monitoring",
+    "project"
+  ],
+  "skills": [
+    "Cloud Monitoring Alert Policy Condition Tuning",
+    "Threshold Comparison Operators",
+    "Condition Evaluation Duration Configuration",
+    "GCP Metric Filter Inspection"
+  ],
+  "verified_at": "2026-12-26T17:36:33Z",
+  "schema_version": 1,
+  "task_id": "152_monitoring_metric_alert_modify",
+  "tags": [
+    "beginner",
+    "modify",
+    "monitoring",
+    "project"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "de952040acd1648a",
+    "content_sha256": "de952040acd1648a",
+    "updated_at": "2026-12-26T17:36:33Z"
+  }
+}

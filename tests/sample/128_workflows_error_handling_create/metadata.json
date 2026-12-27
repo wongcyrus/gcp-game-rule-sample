@@ -1,0 +1,49 @@
+{
+  "title": "Cloud Workflows HTTP Error Handling",
+  "category": "Compute & Serverless",
+  "task_type": "create",
+  "difficulty": "beginner",
+  "estimated_minutes": 15,
+  "marks": 20,
+  "setup_seconds_estimate": 12,
+  "check_seconds_estimate": 6,
+  "check_fail_seconds_estimate": 78,
+  "cleanup_seconds_estimate": 14,
+  "services": [
+    "project",
+    "workflows"
+  ],
+  "skills": [
+    "Authoring Cloud Workflows definition YAML",
+    "Deploying workflows via the Google Cloud Console and Workflows API",
+    "Implementing try/except blocks to trap HTTP error codes",
+    "Returning structured JSON execution results"
+  ],
+  "verified_at": "2026-12-26T15:39:07Z",
+  "schema_version": 1,
+  "task_id": "128_workflows_error_handling_create",
+  "tags": [
+    "beginner",
+    "create",
+    "project",
+    "workflows"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "f7198e233f829816",
+    "content_sha256": "f7198e233f829816",
+    "updated_at": "2026-12-26T15:39:07Z"
+  }
+}

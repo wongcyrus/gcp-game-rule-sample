@@ -1,0 +1,10 @@
+{
+  "stack_name": "gcp-game-{{random_name()}}-stk-{{random_number(100,999)}}",
+  "answer_stack_name": "gcp-game-{{random_name()}}-ans-{{random_number(100,999)}}",
+  "answer_mode": "update_setup",
+  "task_type": "debug",
+  "vpc_name": "gcp-game-{{random_name()}}-vpc-{{random_number(100,999)}}",
+  "subnet_name": "gcp-game-{{random_name()}}-sub-{{random_number(100,999)}}",
+  "firewall_name": "gcp-game-{{random_name()}}-fw-{{random_number(100,999)}}",
+  "route_name": "gcp-game-{{random_name()}}-rte-{{random_number(100,999)}}"
+}

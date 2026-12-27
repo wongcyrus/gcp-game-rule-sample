@@ -1,0 +1,8 @@
+{
+  "stack_name": "gcp-game-{{random_name()}}-stk-{{random_number(100,999)}}",
+  "answer_stack_name": "gcp-game-{{random_name()}}-ans-{{random_number(100,999)}}",
+  "task_type": "debug",
+  "answer_mode": "update_setup",
+  "metric_name": "gcp-game-{{random_name()}}-lbm-{{random_number(100,999)}}",
+  "log_name": "gcp-game-{{random_name()}}-log-{{random_number(100,999)}}"
+}

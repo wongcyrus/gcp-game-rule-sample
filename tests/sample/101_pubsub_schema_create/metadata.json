@@ -1,0 +1,49 @@
+{
+  "title": "Pub/Sub Avro Schema Validation",
+  "category": "Messaging & Event-Driven",
+  "task_type": "create",
+  "difficulty": "beginner",
+  "estimated_minutes": 15,
+  "marks": 20,
+  "setup_seconds_estimate": 16,
+  "check_seconds_estimate": 3,
+  "check_fail_seconds_estimate": 75,
+  "cleanup_seconds_estimate": 24,
+  "services": [
+    "project",
+    "pubsub"
+  ],
+  "skills": [
+    "Defining Avro Schema Definitions in Pub/Sub",
+    "Configuring Topic Schema Settings with JSON Encoding",
+    "Creating Topic Subscriptions for Schema-Enforced Pipelines",
+    "Publishing Validated Payload Events"
+  ],
+  "verified_at": "2026-12-26T13:30:47Z",
+  "schema_version": 1,
+  "task_id": "101_pubsub_schema_create",
+  "tags": [
+    "beginner",
+    "create",
+    "project",
+    "pubsub"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "b62652363d1850a0",
+    "content_sha256": "b62652363d1850a0",
+    "updated_at": "2026-12-26T13:30:47Z"
+  }
+}

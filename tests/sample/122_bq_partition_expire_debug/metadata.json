@@ -1,0 +1,49 @@
+{
+  "title": "BigQuery Partitioned Table Expiration Debug",
+  "category": "Analytics & Data Engineering",
+  "task_type": "debug",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "services": [
+    "bigquery",
+    "project"
+  ],
+  "skills": [
+    "BigQuery Table Diagnostics",
+    "Partition Filter Requirement Debugging",
+    "Time Partitioning Expiration Adjustment",
+    "BigQuery Console Metadata Inspection"
+  ],
+  "schema_version": 1,
+  "task_id": "122_bq_partition_expire_debug",
+  "tags": [
+    "beginner",
+    "bigquery",
+    "debug",
+    "project"
+  ],
+  "setup_seconds_estimate": 15,
+  "check_seconds_estimate": 6,
+  "check_fail_seconds_estimate": 5,
+  "cleanup_seconds_estimate": 17,
+  "verified_at": "2026-12-26T15:21:59Z",
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "3d2446e54d62b658",
+    "content_sha256": "3d2446e54d62b658",
+    "updated_at": "2026-12-26T15:21:59Z"
+  }
+}

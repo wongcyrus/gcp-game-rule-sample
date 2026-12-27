@@ -1,0 +1,48 @@
+{
+  "title": "Firestore Ephemeral Sessions TTL Policy",
+  "category": "Databases",
+  "task_type": "modify",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 19,
+  "check_seconds_estimate": 3,
+  "check_fail_seconds_estimate": 76,
+  "cleanup_seconds_estimate": 20,
+  "services": [
+    "firestore",
+    "project"
+  ],
+  "skills": [
+    "Navigating Firestore Native database settings",
+    "Modifying collection field TTL configurations",
+    "Validating TTL policy association with timestamp attributes"
+  ],
+  "verified_at": "2026-12-26T16:10:35Z",
+  "schema_version": 1,
+  "task_id": "134_firestore_ttl_modify",
+  "tags": [
+    "beginner",
+    "firestore",
+    "modify",
+    "project"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "11c0ba98294ba66f",
+    "content_sha256": "11c0ba98294ba66f",
+    "updated_at": "2026-12-26T16:10:35Z"
+  }
+}

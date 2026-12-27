@@ -1,0 +1,49 @@
+{
+  "title": "VPC Subnet Flow Logs Configuration \u2014 Detailed Guide",
+  "category": "Networking",
+  "task_type": "create",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 15,
+  "check_seconds_estimate": 3,
+  "check_fail_seconds_estimate": 83,
+  "cleanup_seconds_estimate": 50,
+  "services": [
+    "project",
+    "vpc"
+  ],
+  "skills": [
+    "VPC network and custom subnet provisioning",
+    "VPC Flow Logs enablement and configuration",
+    "Configuring aggregation intervals and sampling rates",
+    "Enabling flow log metadata collection"
+  ],
+  "verified_at": "2026-12-27T03:56:18Z",
+  "schema_version": 1,
+  "task_id": "173_vpc_flow_logs_create",
+  "tags": [
+    "beginner",
+    "create",
+    "project",
+    "vpc"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "idea_memory",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "ca79a9e1b4434ea7",
+    "content_sha256": "ca79a9e1b4434ea7",
+    "updated_at": "2026-12-27T03:56:18Z"
+  }
+}

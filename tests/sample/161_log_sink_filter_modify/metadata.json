@@ -1,0 +1,51 @@
+{
+  "title": "Log Router Sink Filter Routing",
+  "category": "Storage",
+  "task_type": "modify",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 28,
+  "check_seconds_estimate": 2,
+  "check_fail_seconds_estimate": 81,
+  "cleanup_seconds_estimate": 27,
+  "services": [
+    "logging",
+    "project",
+    "storage"
+  ],
+  "skills": [
+    "Cloud Logging query syntax",
+    "Log Router sink configuration",
+    "Log severity filtering",
+    "Google Cloud Console Logging navigation"
+  ],
+  "verified_at": "2026-12-27T02:42:40Z",
+  "schema_version": 1,
+  "task_id": "161_log_sink_filter_modify",
+  "tags": [
+    "beginner",
+    "logging",
+    "modify",
+    "project",
+    "storage"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "488c1c75f16ce752",
+    "content_sha256": "488c1c75f16ce752",
+    "updated_at": "2026-12-27T02:42:40Z"
+  }
+}

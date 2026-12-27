@@ -1,0 +1,49 @@
+{
+  "title": "Cloud Logging Ingestion Exclusion Filter",
+  "category": "Observability & Operations",
+  "task_type": "create",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 12,
+  "check_seconds_estimate": 1,
+  "check_fail_seconds_estimate": 76,
+  "cleanup_seconds_estimate": 11,
+  "services": [
+    "logging",
+    "project"
+  ],
+  "skills": [
+    "Cloud Logging query language",
+    "Project log exclusion configuration",
+    "Log ingestion cost optimization",
+    "Severity-based log filtering"
+  ],
+  "verified_at": "2026-12-26T16:18:32Z",
+  "schema_version": 1,
+  "task_id": "137_log_exclusion_create",
+  "tags": [
+    "beginner",
+    "create",
+    "logging",
+    "project"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "467c4a813b10a0c9",
+    "content_sha256": "467c4a813b10a0c9",
+    "updated_at": "2026-12-26T16:18:32Z"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Cloud Monitoring Log-Based Metric Debug",
+  "category": "Observability & Operations",
+  "task_type": "debug",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 15,
+  "check_seconds_estimate": 42,
+  "check_fail_seconds_estimate": 3,
+  "cleanup_seconds_estimate": 19,
+  "services": [
+    "logging",
+    "project"
+  ],
+  "skills": [
+    "Troubleshooting Cloud Logging query and filter syntax",
+    "Configuring log-based counter metrics",
+    "Verifying metric descriptor creation and ingestion in Cloud Monitoring"
+  ],
+  "verified_at": "2026-12-26T14:23:49Z",
+  "schema_version": 1,
+  "task_id": "113_cloud_monitoring_log_metric_debug",
+  "tags": [
+    "beginner",
+    "debug",
+    "logging",
+    "project"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "155bea5c229f6d21",
+    "content_sha256": "155bea5c229f6d21",
+    "updated_at": "2026-12-26T14:23:49Z"
+  }
+}

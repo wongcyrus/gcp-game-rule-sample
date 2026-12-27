@@ -1,0 +1,51 @@
+{
+  "title": "Secret Manager Automatic Rotation Configuration",
+  "category": "Security & Secrets",
+  "task_type": "modify",
+  "difficulty": "beginner",
+  "estimated_minutes": 8,
+  "marks": 20,
+  "setup_seconds_estimate": 50,
+  "check_seconds_estimate": 2,
+  "check_fail_seconds_estimate": 77,
+  "cleanup_seconds_estimate": 31,
+  "services": [
+    "project",
+    "pubsub",
+    "secretmanager"
+  ],
+  "skills": [
+    "Secret Manager rotation policy configuration",
+    "Pub/Sub notification topic linking",
+    "Secret lifecycle management",
+    "GCP Console Secret Manager navigation"
+  ],
+  "verified_at": "2026-12-26T17:08:12Z",
+  "schema_version": 1,
+  "task_id": "143_secret_rotation_modify",
+  "tags": [
+    "beginner",
+    "modify",
+    "project",
+    "pubsub",
+    "secretmanager"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "5a62a3aaf7cf7be6",
+    "content_sha256": "5a62a3aaf7cf7be6",
+    "updated_at": "2026-12-26T17:08:12Z"
+  }
+}

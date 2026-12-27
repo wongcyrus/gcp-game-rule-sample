@@ -1,0 +1,49 @@
+{
+  "title": "Troubleshoot VPC Custom Route Next-Hop Outage",
+  "category": "Networking",
+  "task_type": "debug",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 63,
+  "check_seconds_estimate": 6,
+  "check_fail_seconds_estimate": 90,
+  "cleanup_seconds_estimate": 83,
+  "services": [
+    "project",
+    "vpc"
+  ],
+  "skills": [
+    "VPC route inspection and troubleshooting",
+    "Next-hop gateway configuration",
+    "CIDR destination range verification",
+    "Compute Engine routing table navigation"
+  ],
+  "verified_at": "2026-12-27T03:04:53Z",
+  "schema_version": 1,
+  "task_id": "167_vpc_custom_route_debug",
+  "tags": [
+    "beginner",
+    "debug",
+    "project",
+    "vpc"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "111c4c8859f2610e",
+    "content_sha256": "111c4c8859f2610e",
+    "updated_at": "2026-12-27T03:04:53Z"
+  }
+}

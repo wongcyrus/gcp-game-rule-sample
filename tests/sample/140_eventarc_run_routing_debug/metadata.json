@@ -1,0 +1,54 @@
+{
+  "title": "Eventarc Cloud Run Event Routing Debug",
+  "category": "Messaging & Event-Driven",
+  "task_type": "debug",
+  "difficulty": "beginner",
+  "estimated_minutes": 12,
+  "marks": 20,
+  "setup_seconds_estimate": 124,
+  "check_seconds_estimate": 21,
+  "check_fail_seconds_estimate": 82,
+  "cleanup_seconds_estimate": 51,
+  "services": [
+    "eventarc",
+    "iam",
+    "project",
+    "run",
+    "storage"
+  ],
+  "skills": [
+    "Diagnose Eventarc trigger matching criteria",
+    "Correct Eventarc event filter attributes in Cloud Console or gcloud",
+    "Verify Cloud Run v2 target service destination mapping"
+  ],
+  "verified_at": "2026-12-26T16:48:48Z",
+  "schema_version": 1,
+  "task_id": "140_eventarc_run_routing_debug",
+  "tags": [
+    "beginner",
+    "debug",
+    "eventarc",
+    "iam",
+    "project",
+    "run",
+    "storage"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "10ae86f288a33f81",
+    "content_sha256": "10ae86f288a33f81",
+    "updated_at": "2026-12-26T16:48:48Z"
+  }
+}

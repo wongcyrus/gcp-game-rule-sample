@@ -1,0 +1,53 @@
+{
+  "title": "Cloud Run Secret Manager Integration Debug",
+  "category": "Compute & Serverless",
+  "task_type": "debug",
+  "difficulty": "beginner",
+  "estimated_minutes": 15,
+  "marks": 20,
+  "setup_seconds_estimate": 50,
+  "check_seconds_estimate": 6,
+  "check_fail_seconds_estimate": 79,
+  "cleanup_seconds_estimate": 32,
+  "services": [
+    "iam",
+    "project",
+    "run",
+    "secretmanager"
+  ],
+  "skills": [
+    "Inspect Cloud Run revision conditions and Cloud Logging error entries",
+    "Identify Secret Manager Access Denied errors for Cloud Run service accounts",
+    "Grant roles/secretmanager.secretAccessor to the designated runtime service account",
+    "Redeploy and verify healthy Cloud Run container initialization"
+  ],
+  "verified_at": "2026-12-26T13:46:42Z",
+  "schema_version": 1,
+  "task_id": "104_cloud_run_secret_debug",
+  "tags": [
+    "beginner",
+    "debug",
+    "iam",
+    "project",
+    "run",
+    "secretmanager"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "5ebb00ec2385eb78",
+    "content_sha256": "5ebb00ec2385eb78",
+    "updated_at": "2026-12-26T13:46:42Z"
+  }
+}

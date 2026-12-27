@@ -1,0 +1,11 @@
+{
+  "stack_name": "gcp-game-{{random_name()}}-stk-{{random_number(100,999)}}",
+  "answer_stack_name": "gcp-game-{{random_name()}}-ans-{{random_number(100,999)}}",
+  "task_type": "debug",
+  "answer_mode": "update_setup",
+  "source_dataset_id": "gcpgamesrcds{{random_number(100000,999999)}}{{random_number(100,999)}}",
+  "source_table_id": "gcp-game-{{random_name()}}-src-{{random_number(100,999)}}",
+  "reporting_dataset_id": "gcpgamerptds{{random_number(100000,999999)}}{{random_number(100,999)}}",
+  "reporting_view_id": "gcp-game-{{random_name()}}-vw-{{random_number(100,999)}}",
+  "viewer_sa_id": "v-{{random_name()}}-{{random_number(100,999)}}"
+}

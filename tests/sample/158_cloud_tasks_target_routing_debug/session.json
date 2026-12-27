@@ -1,0 +1,9 @@
+{
+  "stack_name": "gcp-game-{{random_name()}}-stk-{{random_number(100,999)}}",
+  "answer_stack_name": "gcp-game-{{random_name()}}-ans-{{random_number(100,999)}}",
+  "task_type": "debug",
+  "answer_mode": "update_setup",
+  "queue_name": "gcp-game-{{random_name()}}-que-{{random_number(100,999)}}",
+  "service_name": "gcp-game-{{random_name()}}-run-{{random_number(100,999)}}",
+  "sa_id": "sa-{{random_name()}}-{{random_number(100,999)}}"
+}

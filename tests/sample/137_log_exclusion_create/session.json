@@ -1,0 +1,6 @@
+{
+  "stack_name": "gcp-game-{{random_name()}}-stk-{{random_number(100,999)}}",
+  "answer_stack_name": "gcp-game-{{random_name()}}-ans-{{random_number(100,999)}}",
+  "task_type": "create",
+  "exclusion_name": "gcp-game-{{random_name()}}-exc-{{random_number(100,999)}}"
+}

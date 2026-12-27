@@ -1,0 +1,49 @@
+{
+  "title": "Cloud NAT Gateway Private Routing",
+  "category": "Networking",
+  "task_type": "create",
+  "difficulty": "beginner",
+  "estimated_minutes": 15,
+  "marks": 20,
+  "setup_seconds_estimate": 12,
+  "check_seconds_estimate": 4,
+  "check_fail_seconds_estimate": 83,
+  "cleanup_seconds_estimate": 66,
+  "services": [
+    "project",
+    "vpc"
+  ],
+  "skills": [
+    "VPC Subnet Provisioning",
+    "Cloud Router Configuration",
+    "Cloud NAT Auto-Allocation",
+    "Private Egress Routing"
+  ],
+  "verified_at": "2026-12-26T17:17:49Z",
+  "schema_version": 1,
+  "task_id": "146_cloud_nat_routing_create",
+  "tags": [
+    "beginner",
+    "create",
+    "project",
+    "vpc"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "52f982b335aa72eb",
+    "content_sha256": "52f982b335aa72eb",
+    "updated_at": "2026-12-26T17:17:49Z"
+  }
+}

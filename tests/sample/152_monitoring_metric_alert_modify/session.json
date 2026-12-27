@@ -1,0 +1,8 @@
+{
+  "stack_name": "gcp-game-{{random_name()}}-stk-{{random_number(100,999)}}",
+  "answer_stack_name": "gcp-game-{{random_name()}}-ans-{{random_number(100,999)}}",
+  "task_type": "modify",
+  "answer_mode": "update_setup",
+  "policy_display_name": "gcp-game-{{random_name()}}-pol-{{random_number(100,999)}}",
+  "condition_display_name": "gcp-game-{{random_name()}}-cnd-{{random_number(100,999)}}"
+}

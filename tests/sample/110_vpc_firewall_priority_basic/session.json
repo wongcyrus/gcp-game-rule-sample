@@ -1,0 +1,9 @@
+{
+  "stack_name": "gcp-game-{{random_name()}}-stk-{{random_number(100,999)}}",
+  "answer_stack_name": "gcp-game-{{random_name()}}-ans-{{random_number(100,999)}}",
+  "task_type": "create",
+  "vpc_name": "gcp-game-{{random_name()}}-vpc-{{random_number(100,999)}}",
+  "subnet_name": "gcp-game-{{random_name()}}-sub-{{random_number(100,999)}}",
+  "allow_fw_name": "gcp-game-{{random_name()}}-fw-allow-{{random_number(100,999)}}",
+  "deny_fw_name": "gcp-game-{{random_name()}}-fw-deny-{{random_number(100,999)}}"
+}

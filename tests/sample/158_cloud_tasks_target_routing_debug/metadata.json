@@ -1,0 +1,52 @@
+{
+  "title": "Cloud Tasks HTTP Target Delivery & Routing Debug",
+  "category": "Compute & Serverless",
+  "task_type": "debug",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 43,
+  "check_seconds_estimate": 86,
+  "check_fail_seconds_estimate": 84,
+  "cleanup_seconds_estimate": 34,
+  "services": [
+    "cloudtasks",
+    "iam",
+    "project",
+    "run"
+  ],
+  "skills": [
+    "Inspecting Cloud Tasks queue HTTP target settings",
+    "Configuring queue-level URI host and scheme overrides",
+    "Diagnosing task dispatch delivery errors in Cloud Tasks"
+  ],
+  "verified_at": "2026-12-27T02:33:24Z",
+  "schema_version": 1,
+  "task_id": "158_cloud_tasks_target_routing_debug",
+  "tags": [
+    "beginner",
+    "cloudtasks",
+    "debug",
+    "iam",
+    "project",
+    "run"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "6e81dfa2ebd6e956",
+    "content_sha256": "6e81dfa2ebd6e956",
+    "updated_at": "2026-12-27T02:33:24Z"
+  }
+}
