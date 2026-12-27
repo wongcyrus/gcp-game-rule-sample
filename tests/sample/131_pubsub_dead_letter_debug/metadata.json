@@ -1,0 +1,48 @@
+{
+  "title": "Pub/Sub Dead-Letter Topic Routing Debug",
+  "category": "Messaging & Event-Driven",
+  "task_type": "debug",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 39,
+  "check_seconds_estimate": 26,
+  "check_fail_seconds_estimate": 92,
+  "cleanup_seconds_estimate": 33,
+  "services": [
+    "project",
+    "pubsub"
+  ],
+  "skills": [
+    "Inspecting Pub/Sub subscription dead-letter policies in Google Cloud",
+    "Configuring valid max_delivery_attempts thresholds",
+    "Linking dead-letter topics with correct resource name formatting"
+  ],
+  "verified_at": "2026-12-26T15:58:24Z",
+  "schema_version": 1,
+  "task_id": "131_pubsub_dead_letter_debug",
+  "tags": [
+    "beginner",
+    "debug",
+    "project",
+    "pubsub"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "1b7b375575db6379",
+    "content_sha256": "1b7b375575db6379",
+    "updated_at": "2026-12-26T15:58:24Z"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Cloud Storage Lifecycle Transition Rules",
+  "category": "Storage",
+  "task_type": "modify",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 16,
+  "check_seconds_estimate": 1,
+  "check_fail_seconds_estimate": 75,
+  "cleanup_seconds_estimate": 20,
+  "services": [
+    "project",
+    "storage"
+  ],
+  "skills": [
+    "Cloud Storage Object Lifecycle Management",
+    "Storage class transitions (Standard to Nearline)",
+    "Object versioning lifecycle conditions",
+    "GCP Console bucket configuration"
+  ],
+  "verified_at": "2026-12-26T13:54:46Z",
+  "schema_version": 1,
+  "task_id": "107_gcs_lifecycle_modify",
+  "tags": [
+    "beginner",
+    "modify",
+    "project",
+    "storage"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "c0456fb214865625",
+    "content_sha256": "c0456fb214865625",
+    "updated_at": "2026-12-26T13:54:46Z"
+  }
+}

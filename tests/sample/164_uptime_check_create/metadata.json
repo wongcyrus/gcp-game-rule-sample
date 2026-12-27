@@ -1,0 +1,49 @@
+{
+  "title": "Cloud Monitoring Synthetic HTTP Uptime Check",
+  "category": "Observability & Operations",
+  "task_type": "create",
+  "difficulty": "beginner",
+  "estimated_minutes": 10,
+  "marks": 20,
+  "setup_seconds_estimate": 12,
+  "check_seconds_estimate": 1,
+  "check_fail_seconds_estimate": 73,
+  "cleanup_seconds_estimate": 15,
+  "services": [
+    "monitoring",
+    "project"
+  ],
+  "skills": [
+    "Configuring synthetic uptime checks in Cloud Monitoring",
+    "Defining check periods, probe locations, and HTTP request headers",
+    "Setting content matching rules to validate payload integrity",
+    "Verifying uptime check operational status in Google Cloud Console"
+  ],
+  "verified_at": "2026-12-27T02:49:14Z",
+  "schema_version": 1,
+  "task_id": "164_uptime_check_create",
+  "tags": [
+    "beginner",
+    "create",
+    "monitoring",
+    "project"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "f5e61c01d72866f1",
+    "content_sha256": "f5e61c01d72866f1",
+    "updated_at": "2026-12-27T02:49:14Z"
+  }
+}
