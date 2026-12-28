@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "game": "sample",
+  "description": "Static task-to-CloudMon mapping owned by this task pack. Pinning pokemon_id, power_tier, starter_rank, and realm here keeps existing CloudMon stable whenever new tasks are added.",
+  "tasks": {
+    "101_pubsub_schema_create": {
+      "pokemon_id": 4,
+      "power_tier": 1,
+      "realm": "Pub/Sub Forest"
+    },
+    "104_cloud_run_secret_debug": {
+      "pokemon_id": 306,
+      "power_tier": 3,
+      "realm": "Cloud Run Tower"
+    },
+    "107_gcs_lifecycle_modify": {
+      "pokemon_id": 281,
+      "power_tier": 2,
+      "realm": "Bucket Bay"
+    },
+    "110_vpc_firewall_priority_basic": {
+      "pokemon_id": 133,
+      "power_tier": 1,
+      "realm": "VPC Route"
+    },
+    "113_cloud_monitoring_log_metric_debug": {
+      "pokemon_id": 330,
+      "power_tier": 3,
+      "realm": "Cloudlands"
+    },
+    "116_scheduler_oidc_modify": {
+      "pokemon_id": 148,
+      "power_tier": 2,
+      "realm": "Cloud Run Tower"
+    },
+    "119_cloud_tasks_rate_limit_create": {
+      "pokemon_id": 7,
+      "power_tier": 1,
+      "realm": "Cloudlands"
+    },
+    "122_bq_partition_expire_debug": {
+      "pokemon_id": 26,
+      "power_tier": 3,
+      "realm": "BigQuery Cavern"
+    },
+    "125_artifact_cleanup_modify": {
+      "pokemon_id": 259,
+      "power_tier": 2,
+      "realm": "Cloudlands"
+    },
+    "128_workflows_error_handling_create": {
+      "pokemon_id": 158,
+      "power_tier": 1,
+      "realm": "Cloudlands"
+    },
+    "131_pubsub_dead_letter_debug": {
+      "pokemon_id": 123,
+      "power_tier": 3,
+      "realm": "Pub/Sub Forest"
+    },
+    "134_firestore_ttl_modify": {
+      "pokemon_id": 8,
+      "power_tier": 2,
+      "realm": "Firestore Ruins"
+    },
+    "137_log_exclusion_create": {
+      "pokemon_id": 152,
+      "power_tier": 1,
+      "realm": "Cloudlands"
+    },
+    "140_eventarc_run_routing_debug": {
+      "pokemon_id": 82,
+      "power_tier": 3,
+      "realm": "Cloud Run Tower"
+    },
+    "143_secret_rotation_modify": {
+      "pokemon_id": 305,
+      "power_tier": 2,
+      "realm": "Pub/Sub Forest"
+    },
+    "146_cloud_nat_routing_create": {
+      "pokemon_id": 81,
+      "power_tier": 1,
+      "realm": "VPC Route"
+    },
+    "149_bq_authorized_view_debug": {
+      "pokemon_id": 197,
+      "power_tier": 3,
+      "realm": "BigQuery Cavern"
+    },
+    "152_monitoring_metric_alert_modify": {
+      "pokemon_id": 253,
+      "power_tier": 2,
+      "realm": "Monitoring Peak"
+    },
+    "155_artifact_remote_proxy_create": {
+      "pokemon_id": 92,
+      "power_tier": 1,
+      "realm": "Cloudlands"
+    },
+    "158_cloud_tasks_target_routing_debug": {
+      "pokemon_id": 112,
+      "power_tier": 3,
+      "realm": "Cloud Run Tower"
+    },
+    "161_log_sink_filter_modify": {
+      "pokemon_id": 17,
+      "power_tier": 2,
+      "realm": "Bucket Bay"
+    },
+    "164_uptime_check_create": {
+      "pokemon_id": 25,
+      "power_tier": 1,
+      "realm": "Monitoring Peak"
+    },
+    "167_vpc_custom_route_debug": {
+      "pokemon_id": 212,
+      "power_tier": 3,
+      "realm": "VPC Route"
+    },
+    "170_bq_external_table_modify": {
+      "pokemon_id": 2,
+      "power_tier": 2,
+      "realm": "BigQuery Cavern"
+    },
+    "173_vpc_flow_logs_create": {
+      "pokemon_id": 252,
+      "power_tier": 1,
+      "realm": "VPC Route"
+    },
+    "176_pubsub_message_filter_debug": {
+      "pokemon_id": 126,
+      "power_tier": 3,
+      "realm": "Pub/Sub Forest"
+    },
+    "188_gcs_baseline_beginner": {
+      "pokemon_id": 10,
+      "power_tier": 0,
+      "starter_rank": 0,
+      "realm": "Bucket Bay"
+    },
+    "191_pubsub_pull_subscription_create": {
+      "pokemon_id": 19,
+      "power_tier": 0,
+      "starter_rank": 2,
+      "realm": "Pub/Sub Forest"
+    },
+    "194_secret_baseline_basic": {
+      "pokemon_id": 175,
+      "power_tier": 0,
+      "starter_rank": 3,
+      "realm": "Secret Vault"
+    },
+    "197_artifact_container_catalog_create": {
+      "pokemon_id": 16,
+      "power_tier": 0,
+      "starter_rank": 1,
+      "realm": "Cloudlands"
+    }
+  }
+}

@@ -126,21 +126,25 @@ def json_input(request: pytest.FixtureRequest) -> dict[str, Any]:
     gcp_region = _resolve_region()
     seed = os.getenv("GCP_GAME_SESSION_SEED", "").strip() or secrets.token_hex(6)
 
-    pre_rendered = os.getenv("GCP_GAME_SESSION_JSON", "").strip()
-    if pre_rendered:
-        data = json.loads(pre_rendered)
-        if not isinstance(data, dict):
-            raise ValueError("GCP_GAME_SESSION_JSON must decode to a JSON object")
-    else:
-        session_path = task_dir / "session.json"
-        if not session_path.exists():
-            raise FileNotFoundError(f"Missing session.json in {task_dir}")
-        data = _render_session_json(
+    session_path = task_dir / "session.json"
+    data: dict[str, Any] = (
+        _render_session_json(
             session_path,
             project_id=project_id,
             gcp_region=gcp_region,
             seed=seed,
         )
+        if session_path.exists()
+        else {}
+    )
+    pre_rendered = os.getenv("GCP_GAME_SESSION_JSON", "").strip()
+    if pre_rendered:
+        override = json.loads(pre_rendered)
+        if not isinstance(override, dict):
+            raise ValueError("GCP_GAME_SESSION_JSON must decode to a JSON object")
+        data.update(override)
+    elif not session_path.exists():
+        raise FileNotFoundError(f"Missing session.json in {task_dir}")
 
     creds, impersonate_sa = _resolve_credentials()
     data.setdefault("project_id", project_id)

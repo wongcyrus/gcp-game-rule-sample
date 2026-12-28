@@ -1,0 +1,49 @@
+{
+  "title": "Cloud Storage Bucket Baseline Configuration",
+  "category": "Storage",
+  "task_type": "create",
+  "difficulty": "beginner",
+  "estimated_minutes": 5,
+  "marks": 20,
+  "setup_seconds_estimate": 13,
+  "check_seconds_estimate": 2,
+  "check_fail_seconds_estimate": 75,
+  "cleanup_seconds_estimate": 12,
+  "services": [
+    "project",
+    "storage"
+  ],
+  "skills": [
+    "Cloud Storage bucket creation",
+    "Configuring storage location and storage class",
+    "Enabling Uniform bucket-level access",
+    "Enforcing Public Access Prevention"
+  ],
+  "verified_at": "2026-12-28T07:01:36Z",
+  "schema_version": 1,
+  "task_id": "188_gcs_baseline_beginner",
+  "tags": [
+    "beginner",
+    "create",
+    "project",
+    "storage"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "f5e73ae6c75e8ed8",
+    "content_sha256": "f5e73ae6c75e8ed8",
+    "updated_at": "2026-12-28T07:01:36Z"
+  }
+}

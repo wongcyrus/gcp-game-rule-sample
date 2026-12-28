@@ -1,0 +1,48 @@
+{
+  "title": "Artifact Registry Container Catalog",
+  "category": "Compute & Serverless",
+  "task_type": "create",
+  "difficulty": "beginner",
+  "estimated_minutes": 3,
+  "marks": 20,
+  "setup_seconds_estimate": 12,
+  "check_seconds_estimate": 2,
+  "check_fail_seconds_estimate": 78,
+  "cleanup_seconds_estimate": 12,
+  "services": [
+    "artifactregistry",
+    "project"
+  ],
+  "skills": [
+    "Google Cloud Artifact Registry",
+    "Docker Container Repositories",
+    "Regional Resource Placement"
+  ],
+  "verified_at": "2026-12-28T07:29:14Z",
+  "schema_version": 1,
+  "task_id": "197_artifact_container_catalog_create",
+  "tags": [
+    "artifactregistry",
+    "beginner",
+    "create",
+    "project"
+  ],
+  "provenance": {
+    "title": "instruction_md",
+    "category": "tf_fingerprint",
+    "task_type": "tf_fingerprint",
+    "difficulty": "idea_memory",
+    "estimated_minutes": "idea_memory",
+    "marks": "default",
+    "setup_seconds_estimate": "live_pytest_junit",
+    "check_seconds_estimate": "live_pytest_junit",
+    "check_fail_seconds_estimate": "live_pytest_junit",
+    "cleanup_seconds_estimate": "live_pytest_junit",
+    "services": "tf_fingerprint",
+    "skills": "idea_memory",
+    "verification": "live_pytest_junit",
+    "live_verified_sha256": "b05f642335c67b53",
+    "content_sha256": "b05f642335c67b53",
+    "updated_at": "2026-12-28T07:29:14Z"
+  }
+}

@@ -8,6 +8,17 @@ Public sample task pack for **`gcp-game-rule-builder`** and the **GCP Stateful G
 2. `002_pubsub_retention_modify` (`modify`, `answer_mode = "update_setup"`): `setup.tf` enables `pubsub.googleapis.com` and pre-creates a topic + subscription with misconfigured `message_retention_duration`; `answer.tf` updates it in-place.
 3. `003_cloudrun_env_debug` (`debug`, `answer_mode = "update_setup"`): `setup.tf` enables `run.googleapis.com` and deploys a Cloud Run v2 service (`us-docker.pkg.dev/cloudrun/container/hello`) with a broken environment variable; `answer.tf` fixes it in-place.
 
+## Static Game Manifest (`tests/sample/game_manifest.json`)
+
+The `tests/sample/` pack ships with **30 live-verified GCP tasks** (including 4 GCP 101 starter tasks such as `188_gcs_baseline_beginner` *Create a Cloud Storage Bucket*) and a static **`game_manifest.json`** pinning each task's `pokemon_id`, `power_tier` (`0`–`5`), `starter_rank`, and `realm`.
+
+Keeping this mapping inside the task pack repository allows adding new tasks without editing the `gcp-pocket-rpg` game engine or shuffling existing CloudMon assignments. After adding new tasks, append them cleanly with:
+
+```bash
+python ../gcp-pocket-rpg/scripts/sync_game_manifest.py --pack-dir tests/sample
+python ../gcp-pocket-rpg/scripts/sync_game_manifest.py --pack-dir tests/sample --check
+```
+
 ## Running Offline Static Tests
 
 ```bash
