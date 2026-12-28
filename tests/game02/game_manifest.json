@@ -1,7 +1,9 @@
 {
   "schema_version": 1,
-  "game": "sample",
-  "description": "Static task-to-CloudMon mapping owned by this task pack. Pinning pokemon_id, power_tier, starter_rank, and realm here keeps existing CloudMon stable whenever new tasks are added.",
+  "game": "game02",
+  "title": "Game 02 \u00b7 Cloud Builder",
+  "order": 2,
+  "description": "Core, intermediate, and debugging Google Cloud engineering tasks across 16+ GCP services.",
   "tasks": {
     "101_pubsub_schema_create": {
       "pokemon_id": 4,
@@ -132,30 +134,6 @@
       "pokemon_id": 126,
       "power_tier": 3,
       "realm": "Pub/Sub Forest"
-    },
-    "188_gcs_baseline_beginner": {
-      "pokemon_id": 10,
-      "power_tier": 0,
-      "starter_rank": 0,
-      "realm": "Bucket Bay"
-    },
-    "191_pubsub_pull_subscription_create": {
-      "pokemon_id": 19,
-      "power_tier": 0,
-      "starter_rank": 2,
-      "realm": "Pub/Sub Forest"
-    },
-    "194_secret_baseline_basic": {
-      "pokemon_id": 175,
-      "power_tier": 0,
-      "starter_rank": 3,
-      "realm": "Secret Vault"
-    },
-    "197_artifact_container_catalog_create": {
-      "pokemon_id": 16,
-      "power_tier": 0,
-      "starter_rank": 1,
-      "realm": "Cloudlands"
     }
   }
 }

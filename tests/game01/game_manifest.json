@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game": "game01",
+  "title": "Game 01 \u00b7 GCP 101 Starter",
+  "order": 1,
+  "description": "Foundational single-resource Google Cloud 101 tasks (Cloud Storage, Pub/Sub, Secret Manager, Artifact Registry).",
+  "tasks": {
+    "188_gcs_baseline_beginner": {
+      "pokemon_id": 10,
+      "power_tier": 0,
+      "starter_rank": 0,
+      "realm": "Bucket Bay"
+    },
+    "191_pubsub_pull_subscription_create": {
+      "pokemon_id": 19,
+      "power_tier": 0,
+      "starter_rank": 2,
+      "realm": "Pub/Sub Forest"
+    },
+    "194_secret_baseline_basic": {
+      "pokemon_id": 175,
+      "power_tier": 0,
+      "starter_rank": 3,
+      "realm": "Secret Vault"
+    },
+    "197_artifact_container_catalog_create": {
+      "pokemon_id": 16,
+      "power_tier": 0,
+      "starter_rank": 1,
+      "realm": "Cloudlands"
+    }
+  }
+}
