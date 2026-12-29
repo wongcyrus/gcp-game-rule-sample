@@ -13,6 +13,7 @@ import time
 from typing import Any, TypeVar
 
 import jinja2
+import jinja2.sandbox
 import pytest
 
 _T = TypeVar("_T")
@@ -66,7 +67,7 @@ def _serializable_vars(json_input: dict[str, Any]) -> dict[str, Any]:
 
 def _render_tf_file(tf_path: Path, json_input: dict[str, Any]) -> str:
     raw = tf_path.read_text(encoding="utf-8")
-    env = jinja2.Environment(undefined=jinja2.StrictUndefined)
+    env = jinja2.sandbox.SandboxedEnvironment(undefined=jinja2.StrictUndefined)
     template = env.from_string(raw)
     return template.render(**_serializable_vars(json_input))
 

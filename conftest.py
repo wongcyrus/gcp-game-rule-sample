@@ -11,6 +11,7 @@ import secrets
 from typing import Any
 
 import jinja2
+import jinja2.sandbox
 import pytest
 
 try:
@@ -101,7 +102,7 @@ def _render_session_json(
 ) -> dict[str, Any]:
     raw_text = session_path.read_text(encoding="utf-8")
     random_name, random_number = _make_random_helpers(seed)
-    env = jinja2.Environment(undefined=jinja2.StrictUndefined)
+    env = jinja2.sandbox.SandboxedEnvironment(undefined=jinja2.StrictUndefined)
     template = env.from_string(raw_text)
     rendered = template.render(
         random_name=random_name,
